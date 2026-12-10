@@ -1,0 +1,19 @@
+{
+  "best_pt_path": "runs/classify/neonatal_pain/weights/best.pt",
+  "best_pt_copy_path": "models/neonatal_pain_best.pt",
+  "onnx_path": "models/neonatal_pain_best.onnx",
+  "imgsz": 224,
+  "opset": 12,
+  "model_idx_to_name": {
+    "0": "Mild",
+    "1": "Moderate",
+    "2": "No_Pain",
+    "3": "Severe"
+  },
+  "clinical_class_to_id": {
+    "No_Pain": 0,
+    "Mild": 1,
+    "Moderate": 2,
+    "Severe": 3
+  }
+}

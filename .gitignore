@@ -1,0 +1,24 @@
+# Virtual environment (5.4 GB - recreate via requirements.txt)
+.venv/
+venv/
+env/
+
+# Raw & prepared dataset image folders (16,000 images - keep local)
+No_Pain/
+Mild/
+Moderate/
+Severe/
+dataset/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ultralytics temp settings
+.ultralytics/
+
+# OS / IDE junk
+.DS_Store
+Thumbs.db
+*.tmp
