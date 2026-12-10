@@ -1,11 +1,15 @@
---extra-index-url https://download.pytorch.org/whl/cu128
+# Universal requirements (works on CPU, Apple Silicon/MPS, and GPU systems)
+# Optional: For NVIDIA RTX 50-series (Blackwell, sm_120) GPU training, install
+# CUDA 12.8 PyTorch first before running `pip install -r requirements.txt`:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
 
-torch
-torchvision
-ultralytics
-mediapipe
-opencv-python
-pandas
-scikit-learn
-onnx
-onnxruntime-gpu
+torch>=2.0.0
+torchvision>=0.15.0
+ultralytics>=8.3.0
+mediapipe>=0.10.14
+opencv-python>=4.8.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+onnx>=1.15.0
+onnxruntime>=1.17.0
+# onnxruntime-gpu>=1.17.0  # Optional: replace onnxruntime if CUDA + cuDNN are installed
