@@ -1,13 +1,11 @@
-# Install PyTorch CUDA 12.8 first for NVIDIA RTX 5070 (sm_120):
-#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
 --extra-index-url https://download.pytorch.org/whl/cu128
 
-torch>=2.11.0
-torchvision>=0.26.0
-ultralytics>=8.4.0
-mediapipe>=1.3.0
-opencv-python>=5.1.0
-pandas>=3.1.0
-scikit-learn>=1.9.0
-onnx>=1.23.0
-onnxruntime-gpu>=1.32.0
+torch
+torchvision
+ultralytics
+mediapipe
+opencv-python
+pandas
+scikit-learn
+onnx
+onnxruntime-gpu
